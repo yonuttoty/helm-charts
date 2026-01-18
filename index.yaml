@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  nginx-notes-chart:
+  - apiVersion: v2
+    appVersion: 1.29.4-alpine3.23
+    created: "2026-01-18T08:44:40.1055849+02:00"
+    description: A helm chart for Notes Nginx.
+    digest: 3372dd6dfaf4dac24d056c1d08f4e04047094d7b6efd8e8625625b81a0b93ab4
+    name: nginx-notes-chart
+    type: application
+    urls:
+    - nginx-notes-chart-1.0.1.tgz
+    version: 1.0.1
+generated: "2026-01-18T08:44:40.1043948+02:00"
